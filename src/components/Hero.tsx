@@ -37,11 +37,11 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
   const glowX = useTransform(px, [-1, 1], ['-6%', '6%']);
 
   const meta = [
-    education[0].period.split(' – ')[0].split(' ')[1] + ' – Present',
-    'B.Tech AI & ML',
-    `${projects.length} Originals`,
-    `${certifications.length} Certifications`,
-  ];
+  '2021 – 2025',
+  'B.Tech AI & ML',
+  `${projects.length} Originals`,
+  `${certifications.length} Certifications`,
+];
 
   const floating = [
     { text: education[0].score, sub: 'B.Tech AI & ML', pos: 'left-[2%] top-[30%]', depth: 1 },
