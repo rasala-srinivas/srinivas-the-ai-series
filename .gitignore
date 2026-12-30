@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local configuration
+*.local
+/.claude/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Original backup images
+pic_ori.png
+pic1_ori.jpeg
+
+# Original portfolio archive
+sushmita-the-series.zip
